@@ -18,3 +18,5 @@ Thumbs.db
 **/*.flattened-pom.xml
 **/flatter.pom
 flatter.pom**/*.classpath
+logs/
+dependency-reduced-pom.xml
